@@ -1,0 +1,37 @@
+# Flutter
+**/build/
+**/ios/Pods/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dart
+*.log
+*.pid
+
+# Android
+**/local.properties
+**/key.properties
+**/.gradle/
+**/gradle/wrapper/gradle-wrapper.jar
+
+# Build artifacts (APK >50MB, web build)
+*.apk
+admin_web_build/
+
+
